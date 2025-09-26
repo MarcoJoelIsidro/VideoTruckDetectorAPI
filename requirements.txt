@@ -1,0 +1,14 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+pydantic-settings>=2.2
+SQLAlchemy>=2.0
+python-multipart>=0.0.7
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7
+opencv-python>=4.9
+psutil>=5.9
+loguru>=0.7
+transformers>=4.55.4
+python-dotenv>=1.1.1
+ultralytics>=8.3
